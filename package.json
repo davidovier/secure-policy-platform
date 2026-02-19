@@ -1,0 +1,17 @@
+{
+  "name": "secure-policy-platform",
+  "private": true,
+  "scripts": {
+    "dev:api": "cd apps/api && uvicorn api.main:app --reload --port 8000",
+    "dev:dashboard": "pnpm --filter dashboard dev",
+    "build:dashboard": "pnpm --filter dashboard build",
+    "lint:api": "cd apps/api && ruff check .",
+    "typecheck:api": "cd apps/api && mypy .",
+    "test:api": "cd apps/api && pytest",
+    "test:e2e": "pnpm --filter e2e test"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
